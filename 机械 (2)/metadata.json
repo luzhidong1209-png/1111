@@ -1,0 +1,6 @@
+{
+  "name": "蒸汽朋克解谜冒险",
+  "description": "一个机械迷城风格的纯前端解谜游戏，设有废弃发电机房、齿轮密室和中央控制塔三个关卡。玩家需要寻找线索、旋转齿轮、连接线路和破解转轮密码，体验极具质感的蒸汽朋克视听盛宴。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
